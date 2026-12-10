@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0"><link rel="icon" href="./logo.png" type="image/png"><title></title><style>body {
+                -webkit-text-size-adjust: 100% !important;
+                text-size-adjust: 100% !important;
+                -moz-text-size-adjust: 100% !important;
+            }</style><script>(function() {
+                if (typeof WeixinJSBridge == "object" && typeof WeixinJSBridge.invoke == "function") {
+                    handleFontSize();
+                } else {
+                    document.addEventListener("WeixinJSBridgeReady", handleFontSize, false);
+                }
+                function handleFontSize() {
+                    // 设置网页字体为默认大小
+                    WeixinJSBridge.invoke('setFontSizeCallback', { 'fontSize' : 0 });
+                    // 重写设置网页字体大小的事件
+                    WeixinJSBridge.on('menu:setfont', function() {
+                        WeixinJSBridge.invoke('setFontSizeCallback', { 'fontSize' : 0 });
+                    });
+                }
+            })();
+            /*(function (root) {
+                var ksscript = document.createElement('script');
+                ksscript.setAttribute('charset', 'utf-8');
+                ksscript.src = '//p2-yx.adkwai.com/udata/pkg/ks-ad-trace-sdk/ks-trace.3.2.0.min.js';
+                var s = document.getElementsByTagName('script')[0];
+                s.parentNode.insertBefore(ksscript, s);
+            })(window);*/</script><link href="./css/chunk.app.1794883056419.css" rel="preload" as="style"><link href="./css/chunk.npm.vant.1794883056419.css" rel="preload" as="style"><link href="./js/chunk.app.1794883056419.js" rel="preload" as="script"><link href="./js/chunk.chunk-vendors.1794883056419.js" rel="preload" as="script"><link href="./js/chunk.npm.axios.1794883056419.js" rel="preload" as="script"><link href="./js/chunk.npm.buffer.1794883056419.js" rel="preload" as="script"><link href="./js/chunk.npm.core-js.1794883056419.js" rel="preload" as="script"><link href="./js/chunk.npm.vant.1794883056419.js" rel="preload" as="script"><link href="./js/chunk.npm.vue-router.1794883056419.js" rel="preload" as="script"><link href="./js/chunk.npm.vue.1794883056419.js" rel="preload" as="script"><link href="./js/chunk.npm.vuex.1794883056419.js" rel="preload" as="script"><link href="./js/runtime.1794883056419.js" rel="preload" as="script"><link href="./css/chunk.npm.vant.1794883056419.css" rel="stylesheet"><link href="./css/chunk.app.1794883056419.css" rel="stylesheet"></head><body><noscript><strong>We're sorry but the website doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id="app"></div><script src="./js/jquery.min.js"></script><script src="./js/moment.js"></script><script src="./js/jweixin-1.6.0.js"></script><script>//使IOS的点击  :active 生效。
+            document.body.addEventListener('touchstart', function () {
+            }, false);
+            //禁止双指放大
+            document.documentElement.addEventListener('touchstart', function (event) {
+                if (event.touches.length > 1) {
+                    event.preventDefault();
+                }
+            }, false);
+            //禁止双击放大
+            var lastTouchEnd = 0;
+            document.documentElement.addEventListener('touchend', function (event) {
+                var now = Date.now();
+                if (now - lastTouchEnd <= 300) {
+                    event.preventDefault();
+                }
+                lastTouchEnd = now;
+            }, false);</script><script src="./js/runtime.1794883056419.js"></script><script src="./js/chunk.npm.core-js.1794883056419.js"></script><script src="./js/chunk.npm.vant.1794883056419.js"></script><script src="./js/chunk.npm.axios.1794883056419.js"></script><script src="./js/chunk.npm.vue.1794883056419.js"></script><script src="./js/chunk.npm.buffer.1794883056419.js"></script><script src="./js/chunk.npm.vue-router.1794883056419.js"></script><script src="./js/chunk.npm.vuex.1794883056419.js"></script><script src="./js/chunk.chunk-vendors.1794883056419.js"></script><script src="./js/chunk.app.1794883056419.js"></script></body></html>
