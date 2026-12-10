@@ -1,0 +1,29 @@
+name: Build invite pages static package
+on:
+  push:
+    branches:
+      - rebuild-invite-static-20261210
+    paths:
+      - "build_static.py"
+      - "邀请好友.har"
+      - "邀请攻略.har"
+      - ".github/workflows/build-invite-static.yml"
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Extract original HAR resources and build offline site
+        run: python build_static.py
+      - name: Upload ZIP package
+        uses: actions/upload-artifact@v4
+        with:
+          name: invite-pages-static
+          path: dist/邀请好友-邀请攻略-静态版.zip
+          if-no-files-found: error
+          retention-days: 7
